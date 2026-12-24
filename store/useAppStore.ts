@@ -160,5 +160,5 @@ export const useAppStore = create<AppState>((set) => ({
     { id: 'tx-4', date: '2026-04-20', amount: 60, type: 'FORFEIT', restaurantName: 'Le Petit Chef', hash: '2KqLtV...XaN' },
   ],
   addTransaction: (tx) =>
-    set((state) => ({ transactions: [tx, ...state.transactions] })),
+    set((stat) => ({ transactions: [tx, ...state.transactions] })),
 }));
